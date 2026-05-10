@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Form Validation</title>
+</head>
+
+<body>
+
+    <center>
+    <div style="width:400px; border:2px solid black; padding:20px; background-color:white; font-size:20px;">
+
+       <p style="color:solid black;font-size: 30px;">Form Validation</p>
+
+        <form onsubmit="return validate()">
+
+            Name:
+            <input type="text" id="name">
+            <br><br>
+
+            Email:
+            <input type="text" id="email">
+            <br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    
+
+    <p id="msg" style="color:red;"></p>
+
+    <script>
+
+        function validate() {
+
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+
+            
+            if (name == "" || email == "") {
+
+                document.getElementById("msg").innerHTML =
+                    "All fields are required!";
+
+                return false;
+
+            }
+
+        
+            var pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+            if (!email.match(pattern)) {
+
+                document.getElementById("msg").innerHTML =
+                    "Invalid Email!";
+
+                return false;
+
+            }
+
+            document.getElementById("msg").innerHTML =
+                "Form submitted successfully!";
+
+            return true;
+
+        }
+
+    </script>
+
+</body>
+</center>
+
+</html>

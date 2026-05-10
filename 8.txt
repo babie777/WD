@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Calculator</title>
+</head>
+
+<body>
+
+    <center>
+    <div style="width:400px; border:2px solid black; padding:20px; background-color:lightsteelblue; font-size:20px;">   
+
+        <h2>Simple Calculator</h2>
+
+        <input type="number" id="num1" placeholder="Enter first number">
+        <br><br>
+
+        <input type="number" id="num2" placeholder="Enter second number">
+        <br><br>
+
+        <select id="op">
+
+            <option value="+">Addition (+)</option>
+            <option value="-">Subtraction (-)</option>
+            <option value="*">Multiplication (*)</option>
+            <option value="/">Division (/)</option>
+
+        </select>
+
+        <br><br>
+
+        <button onclick="calculate()">
+            Calculate
+        </button>
+
+        <p id="result"></p>
+
+        <script>
+
+            function calculate() {
+
+                var a = parseFloat(document.getElementById("num1").value);
+                var b = parseFloat(document.getElementById("num2").value);
+                var op = document.getElementById("op").value;
+
+                var res;
+
+                if (isNaN(a) || isNaN(b)) {
+
+                    document.getElementById("result").innerHTML =
+                        "Enter valid numbers";
+
+                    return;
+
+                }
+
+                switch (op) {
+
+                    case "+":
+                        res = a + b;
+                        break;
+
+                    case "-":
+                        res = a - b;
+                        break;
+
+                    case "*":
+                        res = a * b;
+                        break;
+
+                    case "/":
+
+                        if (b == 0) {
+
+                            document.getElementById("result").innerHTML =
+                                "Cannot divide by zero";
+
+                            return;
+
+                        }
+
+                        res = a / b;
+                        break;
+
+                    default:
+
+                        document.getElementById("result").innerHTML =
+                            "Invalid operation";
+
+                        return;
+
+                }
+
+                document.getElementById("result").innerHTML =
+                    "Result: " + res;
+
+            }
+
+        </script>
+
+    </center>
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Personal Details</title>
+</head>
+
+<body>
+
+<h2><u>Personal Details</u></h2>
+
+<b>NAME:</b> <font color="blue">Karan Kisan Kokani</font><br><br>
+
+<b>Class:</b> <i>SE-B</i><br><br>
+
+<b>Roll No:</b> <u>33</u><br><br>
+
+<b>College:</b> <font color="green">NMIET</font><br><br>
+
+<b>City:</b> PUNE<br><br>
+
+<b>EMAIL:</b> <font color="red">KARANKOKANI@GMAIL.COM</font><br><br>
+
+<b>PHONE:</b> <u>7410038144</u><br><br>
+
+<b>Hobby:</b> <i>Playing Football</i>
+
+</body>
+</html>

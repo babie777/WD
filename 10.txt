@@ -1,0 +1,20 @@
+<center>
+<?php
+
+$str = "NEEL INGALE";
+
+echo "<h2>String Manipulation Program</h2>";
+
+echo "Original String: " . $str . "<br><br>";
+
+
+echo "Length of String: " . strlen($str) . "<br><br>";
+
+
+echo "Reversed String: " . strrev($str) . "<br><br>";
+
+
+echo "Substring (0 to 4): " . substr($str, 0, 4) . "<br><br>";
+
+?>
+</center>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+</head>
+<body>
+
+    <h1>Welcome</h1>
+    <?php
+        // Set timezone (India)
+        date_default_timezone_set("Asia/Kolkata");
+        // Display current date and time
+        echo "<h2>Current Date & Time: </h2>";
+        echo date("d-m-Y h:i:s A");
+
+    ?>
+</body>
+</html>

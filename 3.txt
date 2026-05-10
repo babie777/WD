@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form</title>
+</head>
+
+<body>
+<div style="width:400px; border:2px solid black; padding:20px; background-color:purple; font-size:20px;">
+    <center>
+
+        <h2>Student Form</h2>
+
+        <form>
+
+            <fieldset style="width:300px">
+
+                Name:
+                <input type="text">
+                <br><br>
+
+                Email:
+                <input type="email">
+                <br><br>
+
+                Gender:
+                <input type="radio" name="g"> Male
+                <input type="radio" name="g"> Female
+                <br><br>
+
+                Date of Birth:
+                <input type="date">
+                <br><br>
+
+                <input type="submit" value="Submit">
+
+            </fieldset>
+
+        </form>
+
+    </center>
+
+</body>
+</html>
+
+
+new 
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form</title>
+</head>
+
+<body>
+
+<div style="width:400px; border:2px solid black; padding:20px; font-size:20px; margin:auto;">
+
+    <h2 style="text-align:center;">Student Form</h2>
+
+    <form>
+
+        Name:
+        <input type="text">
+        <br><br>
+
+        Email:
+        <input type="email">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="g"> Male
+        <input type="radio" name="g"> Female
+        <br><br>
+
+        Date of Birth:
+        <input type="date">
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</div>
+
+</body>
+</html>

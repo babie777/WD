@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Page</title>
+</head>
+
+<body align="center">
+
+    <h2>My Web Page</h2>
+
+    <h3>Image section</h3>
+    <img src="w3schools.jpg" alt="Sample Image">
+
+    <h4>Link Section</h4>
+
+    <p>
+        <a href="https://www.w3schools.com/">Go to Website</a>
+    </p>
+
+    <!-- Nested Table -->
+    <table border="1" align="center">
+
+        <tr>
+            <th>Main Table</th>
+            <th>Nested Table</th>
+        </tr>
+
+        <tr>
+            <td>Student Marks</td>
+
+            <td>
+                <table border="1">
+
+                    <tr>
+                        <td>Subjects</td>
+                        <td>Marks</td>
+                    </tr>
+
+                    <tr>
+                        <td>Maths</td>
+                        <td>96</td>
+                    </tr>
+
+                </table>
+            </td>
+
+        </tr>
+
+    </table>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Page</title>
+</head>
+
+<body align="center">
+
+    <h2>My Web Page</h2>
+
+    <h3>Image section</h3>
+    <img src="image.jpg" alt="Sample Image">
+    <h3>Image section</h3>
+
+    <h4>Link Section</h4>
+
+    <p>
+        <a href="https://github.com/KaranKokani">Go to Website</a>
+    </p>
+
+    <table border="1" align="center">
+
+    <tr>
+        <th>Student</th>
+        <th>Obtained</th>
+    </tr>
+
+    <tr>
+
+        <td>Pablo Escobar</td>
+
+        <td>
+
+            <table border="1">
+
+                <tr>
+                    <td>Subjects</td>
+                    <td>Marks</td>
+                </tr>
+
+                <tr>
+                    <td>Maths</td>
+                    <td>96</td>
+                </tr>
+
+                <tr>
+                    <td>Physics</td>
+                    <td>89</td>
+                </tr>
+
+            </table>
+
+        </td>
+
+    </tr>
+
+    <tr>
+
+        <td>Adolf Hilter</td>
+
+        <td>
+
+            <table border="1">
+
+                <tr>
+                    <td>Subjects</td>
+                    <td>Marks</td>
+                </tr>
+
+                <tr>
+                    <td>Maths</td>
+                    <td>92</td>
+                </tr>
+
+                <tr>
+                    <td>Physics</td>
+                    <td>85</td>
+                </tr>
+
+            </table>
+
+        </td>
+
+    </tr>
+
+</table>
+
+</body>
+</html>
