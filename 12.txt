@@ -1,0 +1,12 @@
+<?php
+// Create an array
+$students = array("Sahil", "Rahul", "Aman", "Priya");
+
+// Display array values
+echo "Array Elements are:<br>";
+
+foreach($students as $value)
+{
+    echo $value . "<br>";
+}
+?>
